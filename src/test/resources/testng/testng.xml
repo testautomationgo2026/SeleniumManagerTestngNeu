@@ -1,11 +1,12 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Automation Suite" parallel="false" >
+
+<suite name="Automation Suite" parallel="false">
 
     <listeners>
         <listener class-name="testSteps.TestHooks.TestListener"/>
     </listeners>
 
-    <test name="Chrome Tests" preserve-order="true">
+    <test name="Chrome Tests">
         <parameter name="browser" value="chrome"/>
         <parameter name="headless" value="false"/>
         <classes>
@@ -14,7 +15,7 @@
         </classes>
     </test>
 
-    <test name="Edge Tests" preserve-order="true">
+    <test name="Edge Tests">
         <parameter name="browser" value="edge"/>
         <parameter name="headless" value="false"/>
         <classes>
@@ -23,7 +24,7 @@
         </classes>
     </test>
 
-    <test name="Firefox Tests" preserve-order="true">
+    <test name="Firefox Tests">
         <parameter name="browser" value="firefox"/>
         <parameter name="headless" value="false"/>
         <classes>
