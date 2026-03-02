@@ -1,0 +1,8 @@
+Run Smoke oder Reg Test damit wird ein File "testng-failed.xml" für felhgeschlagene Test erstellt, was es ermöglicht,
+nur Fehlgeschlagene Test ausführen
+
+mvn clean test "-Dsurefire.suiteXmlFiles=src/test/resources/testng/testng.xml"
+
+rerun nur fehlgeschlagende Test
+mvn test "-Dsurefire.suiteXmlFiles=target/surefire-reports/testng-failed.xml"
+

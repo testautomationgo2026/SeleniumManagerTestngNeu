@@ -51,7 +51,7 @@ fabric.properties
 *.tar.gz
 *.rar
 
-.testergebnisse/
+.testergebnisse/*
 
 hs_err_pid*
 replay_pid*
