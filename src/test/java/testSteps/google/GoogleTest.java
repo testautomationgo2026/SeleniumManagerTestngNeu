@@ -15,7 +15,7 @@ public class GoogleTest extends BaseTest {
         WebDriver driver = useDriver();
         ExtentReport.initTest("Google Search Test", "Google", GlobalVariablen.BROWSER, "Cem Tan");
         driver.get("https://www.google.com");
-        Thread.sleep(15000);
+        Thread.sleep(2000);
         Assert.assertEquals(driver.getTitle(),"Google");
         ScreenshotReporter.reportTestPass("Seite erfolgreich geladen", driver);
     }
